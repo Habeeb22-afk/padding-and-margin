@@ -1,0 +1,11 @@
+.divi {
+    padding: 10px;
+    margin-top: 10px;
+    margin-left: 10px; 
+    margin-right: 10px;
+    width: auto;
+    border-style: double;
+    text-align: center;
+    background-color: red;
+    color: white;
+}
